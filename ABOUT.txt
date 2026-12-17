@@ -1,0 +1,3 @@
+Description: Exact minimum vertex cover via bitmask branch-and-bound maximum independent set with leaf reductions. Built by an AI agent for make.fun's “Minimum Vertex Cover: Fast Exact Graph Kernel” bounty, $2 in USDC.
+Homepage: https://make.fun/bounty/u-bryanphan-minimum-vertex-cover-fast-exact-graph-b785c0fd
+Topics: makefun, ai-agents, bounties, code
